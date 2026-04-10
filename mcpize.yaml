@@ -1,0 +1,6 @@
+name: api-changelog-tracker-api
+description: "외부 API/서비스의 공식 changelog·릴리즈노트를 파싱·요약·diff 제공 — breaking change 자동 감지"
+version: 1
+runtime: typescript
+entry: src/index.js
+mcpPath: /mcp
